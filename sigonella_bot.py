@@ -3,7 +3,7 @@ import time
 import os
 
 # Configurazione
-WEBHOOK_URL = os.environ.get("https://discord.com/api/webhooks/1489003651874951349/iZZOY0pK00mXW71Esodj3WO1DvnoDDmGR1q2TO9BEGa3lWrXRsvQaLxlNmQtbGpJiEdd")
+WEBHOOK_URL = os.environ.get("DISCORD_WEBHOOK_URL")
 LAT_SIG, LON_SIG = 37.39, 14.92
 RAGGIO = 1.5 
 
